@@ -12,7 +12,7 @@ server; the full server and the SPA before removal are at the tag
 | Path | What it was |
 |---|---|
 | `frontend/RunItBack/` | the pages: play, PvP, replays, saved/public games, deck editor, sign-in |
-| `frontend/runitback/` | the engine glue; `pkg/` is the JS side of the srg-core WASM build it shipped with; the 1.4 MB `srg_core_bg.wasm` is left out (over this repo's file size limit): it's in srg_card_search_website at `reference/run-it-back/frontend/runitback/pkg/` up to commit `2770189`, or rebuild it from this repo |
+| `frontend/runitback/` | the engine glue; `pkg/` is the JS side of the srg-core WASM build it shipped with; rebuild `srg_core_bg.wasm` from this repo to run it |
 | `frontend/lib/`, `frontend/auth/` | its API clients and sign-in context |
 | `backend/` | its FastAPI routers, schemas, match tokens, accounts and table setup |
 | `PVP_DESIGN.md`, `FRONTEND_FRAME_ASKS.md` | design notes |
