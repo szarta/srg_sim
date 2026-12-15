@@ -439,6 +439,19 @@ the ``srg-rules`` references):
   opponent; a MATCH rule protects both. In-play-scoped, stacking in last-played
   order. A **stop** means a stop *card*; breaking out is a separate defense — do
   not conflate ``OnStop`` with breakout.
+- **What is a stop card** (Brandon, 2026-12-15): a card with the printed stop
+  sign, recorded as ``is_stop`` in get-diced's ``cards.yaml``. Only main deck
+  cards are stops; competitors and entrances never are, even when their text
+  stops a card, because neither is in the field of play. A stop's conditions
+  decide only whether it can stop a card, not whether it *is* a stop: in play,
+  in the deck and in the discard pile it counts as a stop with its conditions
+  unmet. Either/or cards ("each player flips 1 card **or** stop any Lead
+  Strike") and cards whose condition is in the discard pile are stops. A stop
+  played offensively gets its other effects but not the stop. It stops being a
+  stop only while **blanked**, e.g. a skill stop whose skill requirement the
+  player no longer meets is blank until they do. The engine's
+  ``card_is_stop`` reads the parsed ``Action::Stop`` instead, so it can disagree
+  with ``is_stop`` when a stop clause doesn't parse.
 - **Scry / reveal**: the actor (gimmick owner) chooses even on the opponent's
   deck, and buries the *best* card there (sabotage); model look (count only) vs
   reveal (public ids) visibility.
