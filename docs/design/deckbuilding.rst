@@ -39,6 +39,15 @@ How clean a line's boundary is depends on its age:
 Crowd Meter cards are never part of a line. They set the match or tournament
 stipulation, which the player doesn't choose.
 
+A line is meant to be run by many competitors, so:
+
+- **Competitors are never part of a line.** A line may suit some competitors
+  well, but the competitor card isn't in it.
+- **Signature finishes are out.** A finish listed in a competitor's
+  ``related_finishes`` belongs to that competitor, not to the line
+  (Powerbomb Through The Ladder is Amos The Iron Worker's). Logoless
+  finishes can be in a line (Leg Drop Off The Ladder).
+
 Filling a deck
 --------------
 
