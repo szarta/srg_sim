@@ -449,7 +449,10 @@ the ``srg-rules`` references):
   Strike") and cards whose condition is in the discard pile are stops. A stop
   played offensively gets its other effects but not the stop. It stops being a
   stop only while **blanked**, e.g. a skill stop whose skill requirement the
-  player no longer meets is blank until they do. The engine's
+  player no longer meets is blank until they do. A played stop goes **into play**
+  and is itself hit. A **Finish played as a stop** triggers a finish roll like
+  any other hit Finish, whether or not its text says "if played as a Stop, this
+  card is also a Finish". The engine's
   ``card_is_stop`` reads the parsed ``Action::Stop`` instead, so it can disagree
   with ``is_stop`` when a stop clause doesn't parse.
 - **Scry / reveal**: the actor (gimmick owner) chooses even on the opponent's
