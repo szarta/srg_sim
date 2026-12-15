@@ -19,9 +19,9 @@ Two different things share a word:
 - **Weapon lines.** A printed set built around one weapon (Ladder, Steel Chain,
   Thumbtack, Baseball Bat, Holiday Wrapping Paper, Saber of Light, …). A player
   pushing a line normally runs all of that line's cards. Membership is the
-  ``weapon_line`` list on each card in get-diced's ``cards/cards.yaml``; it is
-  never worked out from the name, because cards that merely share the word
-  (Pineapple Slam, Sami's Baseball Bat) are not in the set. A card can belong
+  ``weapon_line`` list on each card in get-diced's ``cards/cards.yaml``. It is
+  never worked out from the name alone: a card that merely shares the word is
+  not a weapon card (see `Tiers`_). A card can belong
   to two lines (``weapon_line: [Baseball Bat, Thumbtack]``).
 
 A typical line is a base card at #1, #2 or #3 and one card in each slot three
@@ -55,18 +55,16 @@ Filling a deck
 Tiers
 -----
 
-- **Tier 1:** the line's own cards (``weapon_line``).
+- **Tier 1: weapon cards.** A card is a weapon card of a line when it is in
+  the printed set, or when it has the weapon in its name **and** its text
+  looks for the weapon in other cards' names: Leg Drop Off The Ladder has
+  "Ladder" in its name and wants Ladder cards, so it is a Ladder weapon card.
+  Both kinds get ``weapon_line``.
 - **Tier 2:** any other card with the weapon in its name, Bladder Punch for
   Ladder. A deck wanting Ladder cards would run it when there's room, but it
-  ranks below the set: it counts for the line's keyword effects without adding
+  ranks below tier 1: it counts for the line's keyword effects without adding
   synergy of its own.
 
-Whether a card "adds synergy of its own" is read from its text (a card that
-looks for the weapon in other cards' names), not from the ``wants_keywords``
-field, which is not authoritative (coverage-grind's rules-calls).
-
-.. todo::
-
-   Non-set cards that have the weapon in their name **and** look for it in
-   others (Leg Drop Off The Ladder, Steel Chain Punch, Drumstick Choke
-   Clutch): tier 1, tier 2, or a tier between? Ask Brandon.
+Whether a card looks for the weapon is read from its text, not from the
+``wants_keywords`` field, which is not authoritative (coverage-grind's
+rules-calls).
