@@ -1121,7 +1121,6 @@ impl GameState {
     /// (ties broken by canonical skill order), `per_crowd` uses the Crowd Meter
     /// as the delta, clamped to `cap` when set.
     #[allow(clippy::too_many_arguments)]
-    #[allow(clippy::too_many_arguments)]
     fn resolve_buff(
         &self,
         skill: Skill,

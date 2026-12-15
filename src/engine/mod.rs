@@ -2644,7 +2644,6 @@ impl Engine {
     }
 
     #[allow(clippy::too_many_arguments)]
-    #[allow(clippy::too_many_arguments)]
     fn act_discard(
         &mut self,
         selector: &CardFilter,
@@ -3566,7 +3565,6 @@ impl Engine {
     }
 
     #[allow(clippy::too_many_arguments)]
-    #[allow(clippy::too_many_arguments)]
     fn act_modify_roll(
         &mut self,
         who: Who,
@@ -3880,7 +3878,6 @@ impl Engine {
     /// deck bottom (the *worst* on its own deck, the *best* on an opponent's —
     /// sabotage), and disposes of the rest per `rest`. `reveal` makes the seen
     /// cards public (logged); a private "look at" logs only the count.
-    #[allow(clippy::too_many_arguments)]
     #[allow(clippy::too_many_arguments)]
     fn act_scry(
         &mut self,
