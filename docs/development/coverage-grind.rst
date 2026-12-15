@@ -395,7 +395,7 @@ Finding the next family
 
 - ``srg coverage --top96`` reports only clause *shapes*, not names. To recover
   names + uuids, cross-reference ``cards.yaml``
-  (``~/data/srg_card_search_website/backend/app/cards.yaml``; the ``division``
+  (``~/data/srg_card_search_website/cards/cards.yaml``; the ``division``
   field marks top-96 = ``World Championship`` | ``Underworld``) against the
   parser IR :file:`fixtures/parser/cards.ir.json`, keyed by ``db_uuid``. Tally
   the ``Unsupported`` nodes (each carries a ``raw_text`` field) and group by

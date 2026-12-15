@@ -39,9 +39,9 @@ Python-free inside `cargo test`.
   (`stable` + clippy/rustfmt). Build with `cargo`.
 - **`invoke` / `pre-commit`** run through the shared venv `~/data/stars/venv` — do
   **not** create another. (`tasks.py` is a thin Python wrapper over `cargo`.)
-- **Card data:** source of authority is the Postgres DB at
-  `~/data/srg_card_search_website/backend/app` (snapshot: `backend/app/cards.yaml`),
-  built on get-diced.com and synced to consumers. The Rust parser consumes it directly
+- **Card data:** source of authority is `cards/cards.yaml` in the get-diced repo
+  (`~/data/srg_card_search_website`), built into get-diced.com and synced to
+  consumers. The Rust parser consumes it directly
   (`CardIndex::from_yaml`); `srg cards-ir` freezes the parsed corpus into the parser
   golden. Not vendored.
 

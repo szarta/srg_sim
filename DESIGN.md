@@ -57,11 +57,10 @@ Immutable, hashable, serializable.
 - `Deck`: `competitor, entrance, cards:[Card]` (exactly 30) + integrity checks
   (`len==30`, numbers present). Format legality is **not** enforced here.
 
-**Card data source.** The **source of authority** is the PostgreSQL database
-behind the SRG card-search website/app (`~/data/srg_card_search_website/backend/app`,
-`postgresql://…@localhost/srg_cards`), updated often. `loader.py` consumes the
-read-only YAML export (`backend/app/cards.yaml`) regenerated from it. Card data
-is **not vendored** here; the assumption is every user has that repo + DB access.
+**Card data source.** The **source of authority** is `cards/cards.yaml` in the
+SRG card-search repo (`~/data/srg_card_search_website`), updated often; the loader
+reads it directly. Card data is **not vendored** here; the assumption is every user
+has a checkout of that repo.
 
 **Decklist file** (`decks/*.yaml`) — the sim's input:
 ```yaml

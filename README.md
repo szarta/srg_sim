@@ -104,17 +104,13 @@ lives in [`docs/`](docs/) and builds with Sphinx.
 
 ## Card data — source of authority
 
-Card data is **not vendored** in this repo. The source of authority is the
-PostgreSQL database that backs the SRG card-search website and mobile app:
-
-- **Repo / DB:** `~/data/srg_card_search_website/backend/app`
-  (`postgresql://…@localhost/srg_cards`, see `backend/app/database.py`). It is
-  updated often as cards are added and corrected.
-- **Snapshot:** `backend/app/cards.yaml` is a read-only YAML export regenerated
-  from that database — the convenient form the loader consumes.
+Card data is **not vendored** in this repo. The source of authority is
+`cards/cards.yaml` in the get-diced repo (`~/data/srg_card_search_website`),
+which builds get-diced.com and the mobile apps' card DB. It is updated often
+as cards are added and corrected, and the loader reads it directly.
 
 > **Assumption:** anyone using `srg_sim` also has a checkout of the
-> `srg_card_search_website` repo and access to that database.
+> `srg_card_search_website` repo.
 
 ## Authoritative sources (do not re-derive the math)
 

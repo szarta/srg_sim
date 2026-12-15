@@ -4,7 +4,7 @@
 
 The parser's 335 grammar rules (regex → Effect builder), in **precedence order** —
 the FIRST matching rule wins (`match_grammar`). Check here whether a clause shape is
-already handled before modeling a new one. Examples are real clauses from `/home/brandon/data/srg_card_search_website/backend/app/cards.yaml` that
+already handled before modeling a new one. Examples are real clauses from `/home/brandon/data/srg_card_search_website/cards/cards.yaml` that
 each rule is the first to match; `N×` is how many DB clauses it covers.
 
 Regenerate after adding/changing rules: `invoke grammar-catalog`. The rule inventory

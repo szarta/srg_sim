@@ -27,20 +27,18 @@ available; every task they run shells out to ``cargo``. See :doc:`workflow`.
 Card database
 -------------
 
-The **source of authority for card data** is the PostgreSQL database that backs
-the SRG card-search website and mobile app:
+The **source of authority for card data** is ``cards/cards.yaml`` in the SRG
+card-search repo, which builds get-diced.com and the mobile apps' card DB:
 
-    ``~/data/srg_card_search_website/backend/app``
+    ``~/data/srg_card_search_website/cards/cards.yaml``
 
-That database (connection ``postgresql://…@localhost/srg_cards``, see
-``backend/app/database.py``) is updated often as cards are added and corrected.
-A YAML export (``backend/app/cards.yaml``) is regenerated from it and is the
-convenient read-only snapshot the loader consumes.
+It is updated often as cards are added and corrected, and the loader reads it
+directly.
 
 .. note::
 
    The working assumption is that **anyone using this tool also has a checkout
-   of the** ``srg_card_search_website`` **repo and access to that database.**
+   of the** ``srg_card_search_website`` **repo.**
    |project| does not vendor a copy of the card data.
 
 Task tracking

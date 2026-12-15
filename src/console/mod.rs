@@ -16,5 +16,5 @@ pub fn default_cards_path() -> PathBuf {
     let home = std::env::var_os("HOME")
         .map(PathBuf::from)
         .unwrap_or_default();
-    home.join("data/srg_card_search_website/backend/app/cards.yaml")
+    home.join("data/srg_card_search_website/cards/cards.yaml")
 }

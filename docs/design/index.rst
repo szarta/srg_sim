@@ -14,4 +14,5 @@ section supplements it, it does not replace it.
 
    overview
    substrate-split
+   deckbuilding
    open_questions
