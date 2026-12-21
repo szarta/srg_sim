@@ -52,7 +52,12 @@ You do. From their hand, they choose. "Randomly" means nobody chooses.
 
 **A card moves the top card of my deck to my discard pile. Is that a flip?**
 Only if it says "flip".
-[Card Interactions](card-interactions.md#moving-cards) [RB]
+[Card Interactions](card-interactions.md#flipping) [RB]
+
+**I flipped a card. Does its text happen?**
+No. A flipped card isn't played; it just goes to your discard pile. A spotlight
+card's discard-pile effect does apply once it is there.
+[Card Interactions](card-interactions.md#flipping) [RB]
 
 **A card says to search my deck, without "may". Must I take a card?**
 No. You may fail to find.
@@ -61,6 +66,11 @@ No. You may fail to find.
 **Does a gimmick that counts "cards" count my entrance?**
 No. "Cards" means deck cards (#1–30), not competitors, entrances or
 spectacles. [Card Interactions](card-interactions.md#cards) [PC]
+
+**My gimmick triggers when I draw, and the card I played says "draw 2, then
+discard 1". When does my gimmick resolve?**
+After the whole card, discard included. A card resolves completely before any
+gimmick does. [Card Interactions](card-interactions.md#order-of-effects) [GD]
 
 **My gimmick adds text to a card. When does it happen?**
 After the card's printed text: added text goes at the bottom. A gimmick that
@@ -74,7 +84,8 @@ Straight after the effect that drew them finishes, not at the end of the turn.
 ## Rolls
 
 **We bumped. Was that my first turn?**
-No. A bump is a turn roll, not a turn.
+No. A bump is part of the turn roll, not a turn; the turn roll goes on until
+someone wins it.
 [Phases](phases-of-the-game.md#2-the-turn-roll) [PC]
 
 **Two gimmicks trigger on the same turn roll. Which goes first?**
@@ -103,6 +114,10 @@ Yes. SRG's Spotlight Errata page lists them.
 [Card Interactions](card-interactions.md#spotlight-cards) [SSG-SPOT]
 
 ## Start of the match
+
+**We both have "at the start of the match" effects. Whose go first?**
+Roll off; the winner's resolve first.
+[Phases](phases-of-the-game.md#1-before-the-match) [GD]
 
 **Is my entrance "in play"?**
 No. It's revealed with your competitor, not played or in play.

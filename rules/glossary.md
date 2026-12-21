@@ -7,7 +7,7 @@ Terminology page and the "Let's Talk Shop!" series.
 | Term | Means |
 |---|---|
 | **Breakout roll** | One of the 3 rolls to tie or beat a finish roll. [RB] |
-| **Bump** | A tie for the highest turn roll: both draw, roll again. [RB] |
+| **Bump** | A tie for the highest turn roll: both draw and roll again, still in the same turn roll. [RB] [GD] |
 | **Bump in / bump out** | Multiplayer bump rules. See [Multiplayer](multiplayer.md). |
 | **Class** | A competitor's 10 and 9 pair: Goliath, Warrior, Gunslinger, Assassin, Summoner, Cyber. [GD] |
 | **Count out** | Win with no cards in hand or deck at the start of your turn. [RB] |

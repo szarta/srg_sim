@@ -8,8 +8,10 @@
 3. Reveal competitors and entrances, and declare your spectacle team or
    turning point. Choose your target. [RB]
 4. Draw 3 cards. Resolve "at the start of the match" effects from gimmicks and
-   entrances, before or after drawing, in any order you like. If two players'
-   start-of-match effects conflict, roll off. [RB] [PC-TERM]
+   entrances, before or after drawing. [RB] [PC-TERM]
+   - **When both players have start-of-match effects,** roll off: the winner's
+     effects resolve first, then the other player's. (Brandon, 2026-12-21) [GD]
+   - Your own start-of-match effects resolve in any order you like. [PC-TERM]
 
 ## 2. The turn roll
 
@@ -20,9 +22,11 @@
    those are tied, roll off using printed skills, higher first. [RB] [PC]
 3. Work out the winner. **Re-rolls** happen before gimmicks see the result. [PC]
 4. **Bump:** if the highest numbers tie, both players draw 1 card, nobody takes
-   a turn, and you roll again. Bumps have no limit. A bump is a turn roll but
-   not a turn, which matters for "first turn" effects. The skills don't have to
+   a turn, and you roll again. Bumps have no limit. The skills don't have to
    match, only the numbers. [RB] [PC]
+   - **A bump is part of the same turn roll.** The turn roll isn't over until
+     someone wins it; the rolls after a bump continue it. (Brandon, 2026-12-21) [GD]
+   - A bump is not a turn, which matters for "first turn" effects. [PC]
 5. **Effects on winning, losing or bumping** resolve. [PC-TERM]
 6. The winner draws 1 card. Drawing for a turn roll or a bump happens between
    turns, not during anyone's turn. [RB]
@@ -73,8 +77,9 @@ In order: [PC-TERM] [LTS3]
 3. The card's text resolves, top to bottom.
 4. Gimmicks that add text to the card: the added text is at the bottom, so it
    resolves last of the card's text. [RB]
-5. Gimmicks that trigger when a card hits resolve after all the card's
-   effects. [RB] [PC]
+5. Gimmicks resolve only after the card is completely done, including
+   gimmicks that trigger on something the card did, such as a draw. [RB] [PC]
+   (Brandon, 2026-12-21) [GD]
 6. If the card is a Finish: the [finish roll](finish-cards.md).
 
 ## 6. Finish roll and breakout

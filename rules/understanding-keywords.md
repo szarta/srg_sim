@@ -39,9 +39,9 @@ bracket text is the definition. [CARD]
 | Word | Means |
 |---|---|
 | **Blank** | The card's whole text region is blank, including whether it is a stop or a spotlight. Its title, number, card type (Lead, Follow Up, Finish) and move type (Strike, Grapple, Submission) remain. [GD] |
-| **Bury** | Put a card on the bottom of a deck; from your hand unless it says otherwise. [RB] |
+| **Bury** | Put a card on the bottom of a deck; from your hand unless it says otherwise. See [Burying](card-interactions.md#burying). [RB] |
 | **Discard** | Put a card in the discard pile; from your hand unless it says otherwise. [RB] |
-| **Flip** | Put the top card of your deck in your discard pile. [RB] |
+| **Flip** | Put the top card of your deck in your discard pile. See [Flipping](card-interactions.md#flipping). [RB] |
 | **Hit** | A played card that isn't stopped goes into play and its text happens. [RB] [PC] |
 | **Put into play** | Into play without being played: no stop, no one-time text, no finish roll. [PC] |
 | **Spotlight** | The card has an effect outside normal play: in the discard pile, hand, or in play. [RB] |

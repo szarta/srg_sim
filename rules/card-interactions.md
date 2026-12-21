@@ -20,11 +20,17 @@
 
 ## Order of effects
 
+**A card resolves completely before any gimmick does.** Every effect on the
+card happens first, top to bottom, including its draws, searches and choices.
+Only then do gimmicks resolve, even a gimmick triggered by something partway
+through the card (a gimmick that triggers when you draw waits until the whole
+card is done). (Brandon, 2026-12-21) [GD]
+
 1. Card text resolves top to bottom. [LTS3]
 2. Text a gimmick adds goes at the bottom of the card's text, so it resolves
    after the printed text. [RB] [PC]
-3. A gimmick that triggers when a card hits resolves after all the card's
-   effects. [RB] [PC]
+3. A gimmick that triggers when a card hits, or on something the card did,
+   resolves after all the card's effects. [RB] [PC] [GD]
 4. When two players' gimmicks trigger on the same turn roll, the higher roll
    resolves first; tied, roll off on printed skills. [RB] [PC]
 
@@ -63,13 +69,35 @@ spotlight, if SRG or srgpc confirms it. [GD]
 | **Shuffle into** | put cards into a deck, then shuffle it | |
 | **Search** | look through your deck for a card; shuffle afterwards | |
 
-- Moving the top card of a deck to the discard pile is a **flip** only if the
-  text says "flip". [RB] [PC]
 - **Who chooses when burying:** if you make your opponent bury from their
   discard pile, you choose. From their hand, they choose. "Randomly" means no
   one chooses. [PC]
 - **Failing to find.** A few cards make you search without "may". You may still
   choose not to find a card, even if one is there. [PC]
+
+### Burying
+
+To **bury** a card is to put it face down on the bottom of a deck. [RB]
+
+- Unless the text says where from, you bury from your hand. Some effects bury
+  from a discard pile instead, such as passing: when you pass, you bury 1 card
+  from your discard pile when the turn ends. [RB] [PC]
+- A buried card isn't played or discarded, so nothing on it happens, and
+  "when this card is discarded" doesn't trigger. [RB]
+- Burying with no card to bury does nothing: with an empty discard pile, a
+  pass buries 0 cards. (Brandon, 2026-12-21) [GD]
+
+### Flipping
+
+To **flip** is to move the top card of your deck to your discard pile. [RB]
+
+- A flipped card isn't played and doesn't hit: its text doesn't happen, and
+  there is no stop or finish roll. It is simply in your discard pile, where
+  effects that add cards from the discard pile can find it, and where a
+  spotlight card's discard-pile effect applies. [RB]
+- Only text that says "flip" is a flip. Another card that moves the top card
+  of a deck to the discard pile doesn't trigger "when you flip" effects. [RB]
+  [PC]
 
 ## "Cards"
 

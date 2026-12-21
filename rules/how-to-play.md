@@ -30,14 +30,16 @@ out of it. [RB]
 4. Choose an opponent as your **target**. In a singles match there is only one,
    but some effects refer to your target. [RB]
 5. Each player draws 3 cards. Resolve any "at the start of the match" effects
-   now, before or after drawing, as you choose. [RB]
+   now, before or after drawing, as you choose. If both players have them,
+   roll off to see whose resolve first. [RB] (Brandon, 2026-12-21) [GD]
 6. Wish your opponent good luck. [RB]
 
 ## A round of play
 
 1. **Turn roll.** Both players roll. Each reads their competitor's number for
    the skill they rolled. The higher number draws 1 card and takes the turn. A
-   tie is a **bump**: both players draw 1 card and roll again. See
+   tie is a **bump**: both players draw 1 card and roll again, still in the
+   same turn roll. See
    [Phases Of The Game](phases-of-the-game.md). [RB]
 2. **Your turn.** Play 1 card, or pass. A card's type decides when you can play
    it: a **Lead** any time, a **Follow Up** once you have a Lead in play, a
