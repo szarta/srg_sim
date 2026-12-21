@@ -38,7 +38,8 @@ might still reveal a spectacle. [RB]
 - **Pass and bury.** End your turn without playing a card. When the turn ends
   you must bury 1 card from your discard pile (choose it and put it on the
   bottom of your deck). This happens after the turn ends and before the next
-  turn roll. If an effect lets you do something when you end your turn without
+  turn roll. With an empty discard pile you bury nothing. (Brandon,
+  2026-12-21) If an effect lets you do something when you end your turn without
   playing a card, do it before or after the bury, as you choose. [RB]
 - **Use your gimmick, card effects or a spectacle.** A few gimmicks can be used
   without a roll or a card, for example by discarding cards. [RB]
@@ -47,12 +48,13 @@ might still reveal a spectacle. [RB]
 stopped. Some effects let you play more, but no more than **2 cards can hit** in
 one turn; once 2 have hit, you can't play another that turn. [RB] [PC]
 
-**Mulligan (the "Dil-Khari" rule).** On your first turn (your own first turn,
-not the first turn of the match), if you have no Lead in play and none in hand,
+**Mulligan (the "Dil-Khari" rule).** On your own first turn, however many turns
+and bumps your opponent has had before it, if you have no Lead in play and none
+in hand,
 you may show your hand to your opponent, bury those cards, and draw the same
 number. If you still have no Lead, you may repeat. Then play your turn as
 normal. A mulligan triggers no gimmick, stipulation or card text, and card text
-can't forbid it. [RB] [PC] See [open questions](open-questions.md#mulligan).
+can't forbid it. [RB] [PC] (Brandon, 2026-12-21) [GD]
 
 ## 4. Your opponent's turn
 

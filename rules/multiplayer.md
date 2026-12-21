@@ -35,8 +35,11 @@ Tunneled and Targeted lists cover every competitor. [PC-MM]
   players who rolled lower are out of the ring after the bump draw. They roll
   among themselves and play against whoever is in. [PC-MM]
 - **Bump out:** when any players roll the same number, their rolls count as 0,
-  with no draw. If everyone bumps out, it's a normal bump. [SSG] [PC-MM] See
-  [open questions](open-questions.md#bump-out).
+  with no draw. If everyone bumps out, it's a normal bump. [SSG] [PC-MM]
+- **Which bump rule** a match uses is up to the organizer. The official site
+  suggests bump out for 3 or more active opponents; srgpc uses bump in for
+  triads and 2-on-2, and bump out for 5 or more players. (Brandon, 2026-12-21)
+  [GD]
 - **Tag partners tie for highest:** both draw, and they choose who takes the
   turn. [RB]
 
@@ -73,12 +76,12 @@ player it was played against declines to stop. [PC-MM]
 When another player rolls a breakout roll, you may roll a **save roll** with
 them. If it is the same skill, add your number to their breakout roll. [RB]
 
-## Team up
+## Assisting a breakout
 
-In matches with 3 or more active opponents, when a player rolls a finish roll
-you may **team up**: roll too, and if it is the same skill, their finish roll
-gets +1. If you team up, discard your cards in play as if you had played the
-finish. [SSG] (srgpc doesn't list this rule.)
+There is no help for a finish roll: the official site's old "team up" rule
+(+1 to a finish roll) isn't used. In some matches, other players may instead
+**assist a breakout**: if the assisting player rolls the same skill as the
+breakout roll, the player breaks out. (Brandon, 2026-12-21) [GD]
 
 ## Match types
 

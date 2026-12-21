@@ -17,7 +17,9 @@ bottom left corner. Skill cards are among the strongest cards in the game. [RB]
 ## The limit of two
 
 - A deck may hold **at most 2** skill cards. [RB] [PC]
-- **Entrances don't count** toward the limit. [GD]
+- **Entrances don't count** toward the limit: they aren't skill cards, because
+  they have no number #1–30 and aren't part of the deck. (Brandon,
+  2026-12-21) [GD]
 - Some entrances and competitors raise it, for example the L.F.F. Triple Threat
   Triad Title Belt (1 more) and Runtime Terror (V2) (up to 5). [CARD] [GD]
 

@@ -19,7 +19,8 @@ reveal when they apply. They are not in your deck and are never "played". [RB]
   [RB]
 - **Common choices:** Taunt and Advise From The Sidelines. [LTS2]
 
-A spectacle card's name finishes the sentence on its team's card (for example
+get-diced tags each spectacle card Newman or Valiant. A spectacle card's name
+finishes the sentence on its team's card (for example
 "Chases Off The Manager"). [CARD]
 
 ## Turning Points
