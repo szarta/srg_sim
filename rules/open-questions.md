@@ -1,22 +1,21 @@
 # Open questions
 
-These are places where the sources disagree, or none of them answers. Each
-needs Brandon's ruling before the text goes on get-diced.com. Once ruled, fold
-the answer into its section, mark it **(Brandon, date)**, and delete the
-question.
+Rules we are still confirming: places where the sources disagree, or none of
+them answers. Where we have settled on a reading for now, it says so. If you
+know the answer, or have an SRG ruling on one of these, please tell us.
 
 ## Finish roll checks
 
 Ruled for now (Brandon, 2026-12-21): a check such as "if your Finish roll is 7
 or less" reads the raw finish roll, without bonuses from the Crowd Meter or
-cards. This matches srg_sim. srgpc's Sharpshooter Formula applies the finish
+cards. This matches get-diced's match engine. srgpc's Sharpshooter Formula applies the finish
 card's skill boosts first. [PC] **Awaiting confirmation from SRG.**
 
 ## Count out
 
 - **Rulebook:** at the start of your turn, with no cards in hand and deck. [RB]
 - **srgpc:** win a turn roll with no cards in hand or deck. [PC]
-- **srg_sim:** a win on a won turn with an empty deck and hand. [SIM]
+- **get-diced's match engine:** a win on a won turn with an empty deck and hand. [SIM]
 
 All three agree that you must win the turn roll. Is a count out checked before
 or after the draw for winning the turn roll? With an empty deck there is
@@ -37,7 +36,7 @@ Count outs in general also need confirming: see [Count out](#count-out).
 ## Recover
 
 Smoke Screen says "Recover 2" and "Recover 1" without explaining Recover.
-Brandon doesn't know yet what it means. **Awaiting confirmation from SRG.**
+We don't know yet what it means. **Awaiting confirmation from SRG.**
 
 ## Turning Points
 

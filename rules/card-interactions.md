@@ -50,8 +50,8 @@ two were printed with it but don't (Rage's Anger Overload, Terror Skull's The
 Reign Of Terror). The list is on supershowthegame.com's Spotlight Errata page.
 [SSG-SPOT] get-diced marks each card's spotlight as corrected. [GD]
 
-Under Brandon's rule, any effect from outside play makes a card a spotlight.
-That is how get-diced marks cards. [GD]
+On get-diced, any card with an effect from outside play is marked as a
+spotlight, if SRG or srgpc confirms it. [GD]
 
 ## Moving cards
 
