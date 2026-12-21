@@ -217,7 +217,8 @@ No. A mulligan triggers nothing and card text can't forbid it.
 **Giant Mode lists Power-Power-Technique-Technique-Technique. Must I roll them
 in that order? Do I choose when to use it?**
 Any order counts, and you don't choose: it triggers as soon as you have rolled
-them all, then starts counting again.
+them all, then starts counting again. Every roll for a turn roll counts, even
+one that bumps or that you lose.
 [Building A Deck](building-a-deck.md#entrance-gear) [GD]
 
 **Can I use a spectacle and a turning point?**

@@ -61,6 +61,9 @@ Technique-Technique") and an effect. [CARD]
 
 - **Keep track** of the skills you roll for your turn rolls. Once you have
   rolled every skill on the list, the effect happens. (Brandon, 2026-12-21) [GD]
+- **Every turn roll counts.** Any roll you make for a turn roll counts toward
+  the gear: rolls that bump, and rolls of a turn roll you lose. Other rolls,
+  such as finish and breakout rolls, don't. (Brandon, 2026-12-21) [GD]
 - **Any order.** The list is a set, not a sequence: for Giant Mode, Power,
   Technique, Power, Technique, Technique counts. Skills you roll that aren't on
   the list don't break it. (Brandon, 2026-12-21) [GD]
