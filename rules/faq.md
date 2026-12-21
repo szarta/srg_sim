@@ -1,0 +1,129 @@
+# FAQ
+
+Short answers to common interaction questions. Each links to its rule.
+
+## Playing cards
+
+**Can I play a Follow Up or Finish as a stop with no Lead in play?**
+Yes. The Lead and Follow Up requirements only apply on your own turn.
+[Stops](understanding-stops.md#rules-for-stops) [RB]
+
+**Can my opponent stop my stop?**
+No. A card played as a stop can't be stopped.
+[Stops](understanding-stops.md#rules-for-stops) [RB]
+
+**If I stop a card with a Finish, do I get a finish roll?**
+Yes. A Finish that hits causes a finish roll, including one played as a stop.
+[Stops](understanding-stops.md#rules-for-stops) [RB] [SIM]
+
+**I played a stop card on my own turn. Is it a stop?**
+It stops nothing, so only its other text happens. It still counts as a stop in
+play for gimmicks that count stops.
+[Stops](understanding-stops.md#rules-for-stops) [PC] [LTS3]
+
+**Does stopping a card with my Grapple count as "hitting a Grapple"?**
+Yes for gimmicks, unless the gimmick says "during your turn".
+[Stops](understanding-stops.md#rules-for-stops) [LTS3]
+
+**How many cards can I play in a turn?**
+Normally 1, hit or stopped. If effects let you play more, still only 2 can hit;
+after the second hits you can't play another.
+[Phases](phases-of-the-game.md#3-your-turn) [RB]
+
+**While my card is being played, is it still in my hand?**
+Yes, until it hits or is stopped. That matters for "cards in hand" checks.
+[Card Interactions](card-interactions.md#hit-put-into-play-and-played) [RB]
+
+## Effects
+
+**An effect put a card into play. Do I get its "draw 1 card"?**
+No. A card put into play wasn't hit: its one-time text doesn't happen, only its
+lasting text such as skill boosts. A Finish put into play has no finish roll.
+[Card Interactions](card-interactions.md#hit-put-into-play-and-played) [PC] [LTS3]
+
+**My card was stopped. Can its "if stopped" text pick it from the discard
+pile?**
+No. The "if stopped" text resolves before the card goes to the discard pile.
+[Card Interactions](card-interactions.md#if-stopped) [RB]
+
+**I make my opponent bury a card from their discard pile. Who chooses?**
+You do. From their hand, they choose. "Randomly" means nobody chooses.
+[Card Interactions](card-interactions.md#moving-cards) [PC]
+
+**A card moves the top card of my deck to my discard pile. Is that a flip?**
+Only if it says "flip".
+[Card Interactions](card-interactions.md#moving-cards) [RB]
+
+**A card says to search my deck, without "may". Must I take a card?**
+No. You may fail to find.
+[Card Interactions](card-interactions.md#moving-cards) [PC]
+
+**Does a gimmick that counts "cards" count my entrance?**
+No. "Cards" means deck cards (#1–30), not competitors, entrances or
+spectacles. [Card Interactions](card-interactions.md#cards) [PC]
+
+**My gimmick adds text to a card. When does it happen?**
+After the card's printed text: added text goes at the bottom. A gimmick that
+triggers when a card hits waits until all the card's effects are done.
+[Card Interactions](card-interactions.md#order-of-effects) [RB]
+
+**I drew up to 12 cards. When do I discard down?**
+Straight after the effect that drew them finishes, not at the end of the turn.
+[Phases](phases-of-the-game.md#maximum-and-minimum-hand-size) [RB]
+
+## Rolls
+
+**We bumped. Was that my first turn?**
+No. A bump is a turn roll, not a turn.
+[Phases](phases-of-the-game.md#2-the-turn-roll) [PC]
+
+**Two gimmicks trigger on the same turn roll. Which goes first?**
+The higher roll. If tied, roll off on printed skills.
+[Phases](phases-of-the-game.md#2-the-turn-roll) [RB]
+
+**At Crowd Meter 0 I rolled my 10 for a breakout. Do I break out?**
+In a singles match with no stipulations, yes, whatever the finish roll.
+[Finish Cards](finish-cards.md#crowd-meter-0-safety) [RB]
+
+## Deck building
+
+**Can I put a skill card in my deck if my competitor doesn't meet it?**
+Yes. Its text is blank until you meet the requirement.
+[Skill Cards](understanding-skill-cards.md#not-meeting-the-requirement) [RB]
+
+**Does my entrance count toward my two skill cards?**
+No. [Skill Cards](understanding-skill-cards.md#the-limit-of-two) [GD]
+
+**Can I use another competitor's finishes?**
+Only finishes with a logo your competitor prints, and generic finishes with no
+logo. [Finish Cards](finish-cards.md#which-finishes-you-may-use) [RB]
+
+**Can a card that was printed without a spotlight still be a spotlight card?**
+Yes. SRG's Spotlight Errata page lists them.
+[Card Interactions](card-interactions.md#spotlight-cards) [SSG-SPOT]
+
+## Start of the match
+
+**Is my entrance "in play"?**
+No. It's revealed with your competitor, not played or in play.
+[Building A Deck](building-a-deck.md#entrance) [RB]
+
+**Can a card stop me from taking a mulligan?**
+No. A mulligan triggers nothing and card text can't forbid it.
+[Phases](phases-of-the-game.md#3-your-turn) [PC]
+
+**Can I use a spectacle and a turning point?**
+No. A turning point is chosen instead of a spectacle team, before the match.
+
+**Is a turning point a spectacle?**
+No. It behaves like one, but cards that mention spectacles don't affect it.
+
+**My partner used a spectacle. Can I use one too?**
+No. A team uses at most one spectacle per match.
+[Spectacles / Turning Points](spectacles-and-turning-points.md#spectacles) [GD]
+
+**My skill card is blank because I don't meet its requirement. Can I still
+play it?**
+Yes, as a blank card. It has no text, so it can't stop anything.
+[Skill Cards](understanding-skill-cards.md#not-meeting-the-requirement) [GD]
+[Spectacles / Turning Points](spectacles-and-turning-points.md#turning-points) [GD]
