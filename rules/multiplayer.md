@@ -74,14 +74,13 @@ player it was played against declines to stop. [PC-MM]
 ## Saving another player
 
 When another player rolls a breakout roll, you may roll a **save roll** with
-them. If it is the same skill, add your number to their breakout roll. [RB]
-
-## Assisting a breakout
+them, to assist the breakout. If you roll the same skill, add your number to
+their breakout roll. [RB] The two together must still tie or beat the finish
+roll: against a finish roll of 15, a breakout roll of 7 plus a save roll of 6
+makes 13, which doesn't break out. (Brandon, 2026-12-21) [GD]
 
 There is no help for a finish roll: the official site's old "team up" rule
-(+1 to a finish roll) isn't used. In some matches, other players may instead
-**assist a breakout**: if the assisting player rolls the same skill as the
-breakout roll, the player breaks out. (Brandon, 2026-12-21) [GD]
+(+1 to a finish roll) isn't used. (Brandon, 2026-12-21) [GD]
 
 ## Match types
 
