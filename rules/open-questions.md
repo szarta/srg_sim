@@ -11,6 +11,11 @@ or less" reads the raw finish roll, without bonuses from the Crowd Meter or
 cards. This matches get-diced's match engine. srgpc's Sharpshooter Formula applies the finish
 card's skill boosts first. [PC] **Awaiting confirmation from SRG.**
 
+srgpc's rulings page also orders the finish two ways: its "Finish Roll" entry
+rolls first and then resolves the card's effects, while its Sharpshooter
+Formula resolves the card's effects first. get-diced follows the rulebook:
+the finish's text resolves, then the roll. [RB] [PC]
+
 ## Turn roll bonuses after a bump
 
 Ruled for now (Brandon, 2026-12-21): The Hard Counter's turn roll bonus (+1,

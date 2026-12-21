@@ -57,7 +57,8 @@ cards (Jurassic Juggernaut: Goliath; Ultra Dracula: Summoner). [GD] [CARD]
 
 Divisions decide which tournaments a competitor may enter. They come from the
 Supershow Scoring App (supershow-scoring.app), and a committee (the "Spiders",
-Project Spider) reviews them every four months. [PC] [LTS5] [GD]
+Project Spider) reviews them every four months. [PC] [LTS5] [GD] An older
+soft-booking list for 2-on-2 matches, the T-50 list, is no longer used. [PC]
 
 | Division | Who is in it |
 |---|---|

@@ -10,7 +10,9 @@ out of it. [RB]
 - **A competitor card.** It has six skills, each with a number, and a
   **gimmick**, its unique rule. See [Choosing A Competitor](choosing-a-competitor.md). [RB]
 - **A deck of 30 cards**, one card for each number #1 to #30. See
-  [Building A Deck](building-a-deck.md). [RB]
+  [Building A Deck](building-a-deck.md). Each card's move type is printed on
+  it and shown by its colour: Strike cards are yellow-green, Grapple cards
+  blue, and Submission cards purple. [RB] [PC]
 - **A Supershow die.** Its six faces are the six skills: Power, Technique,
   Agility, Strike, Submission and Grapple. There are no numbers on it: you
   read the number for the face you roll from your competitor. [RB] [PC]

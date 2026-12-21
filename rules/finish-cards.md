@@ -43,6 +43,10 @@ The Ring Steps (V2) ("The Crowd Meter is considered -1 for all effects"),
 changes what card text reads, as in "if the Crowd Meter is 1 or less". It does
 not change the Crowd Meter's bonus to the finish roll. (Brandon, 2026-12-21) [GD]
 
+**Two checks.** With two effects that check the finish roll (for example a
+sharpshooter finish and the entrance Calling In Kanik), resolve one, then the
+next only if the finish roll is still in its range. [PC]
+
 srgpc's "Sharpshooter Formula" orders the same steps, but applies the finish
 card's skill boosts before the check. Until SRG confirms otherwise, get-diced
 follows the raw roll. [PC]

@@ -3,8 +3,9 @@
 ## The 30 numbers
 
 A deck is exactly 30 cards: one card for each number #1 to #30, no number
-twice. To change a card, swap it for another card with the same number. Your
-competitor and entrance are separate from the deck. [RB] [PC]
+twice, unless a gimmick says otherwise. To change a card, swap it for another
+card with the same number. Your competitor and entrance are separate from the
+deck. [RB] [PC]
 
 The number fixes the card's type and move type. This holds for every printing
 in get-diced's data. [CARD]
@@ -51,6 +52,12 @@ logo, or generic finishes with no logo. See [Finish Cards](finish-cards.md). [RB
 One entrance, optional. It is revealed with your competitor at the start of the
 match, and it is not played and not in play. Some entrances carry a logo or a
 skill requirement. [RB] [PC] [GD]
+
+- **One by default.** Any competitor may use any entrance, but only one. [PC]
+- **One-time or passive.** Some entrances have a one-time effect (Guest Valet,
+  Ring Announcer); turn one over once it can no longer be used. Others are
+  passive and last the whole match (Backstage Consultation, Spectacular Run-In
+  With The Dread Pirate Crew). [PC]
 
 ### Entrance gear
 
