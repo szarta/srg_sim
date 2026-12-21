@@ -49,6 +49,8 @@ bracket text is the definition. [CARD]
 | **Target** | The opponent you chose for targeted effects. [RB] |
 | **Tunnel** | The cards in play between two players. [RB] |
 | **Once per match / once a turn** | Counted for that card or gimmick. [CARD] |
+| **Once a turn roll / once per turn roll** | Once in the whole turn roll, bumps included; see [Phases](phases-of-the-game.md#2-the-turn-roll). [GD] |
+| **The last turn roll** | The previous whole turn roll phase (who won it, whether it bumped), not an earlier roll of this one. [GD] |
 
 For community words such as "tutor", "jamming" and "see one, stop one", see the
 [Glossary](glossary.md).

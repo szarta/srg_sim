@@ -88,6 +88,30 @@ No. A bump is part of the turn roll, not a turn; the turn roll goes on until
 someone wins it.
 [Phases](phases-of-the-game.md#2-the-turn-roll) [PC]
 
+**My gimmick works "once a turn roll". We bumped. Can I use it on the roll
+after the bump?**
+Yes, if you didn't use it before the bump. Once used, it's gone until the next
+turn roll, however many bumps follow; the turn roll lasts until someone wins.
+[Phases](phases-of-the-game.md#2-the-turn-roll) [GD]
+
+**My gimmick says "if you did not bump on the last turn roll". We've bumped
+twice this turn roll. Does it still apply?**
+Yes, if the previous turn roll phase had no bump. "The last turn roll" is the
+previous phase, not the bumps in this one.
+[Phases](phases-of-the-game.md#2-the-turn-roll) [GD]
+
+**The Hard Counter made my turn roll +2 and we bumped. Is my next roll +2
+too?**
+Our reading for now: no. It applies once, to the roll it boosted, not to the
+rolls after a bump. We are asking for clarification.
+[Open questions](open-questions.md#turn-roll-bonuses-after-a-bump) [GD]
+
+**I re-rolled, then we bumped, then I won the turn roll. Is Artful Dodge also a
+Follow Up this turn?**
+Yes. "Your last turn roll" is the whole turn roll phase that gave you this
+turn, and you re-rolled during it.
+[Phases](phases-of-the-game.md#2-the-turn-roll) [GD]
+
 **Two gimmicks trigger on the same turn roll. Which goes first?**
 The higher roll. If tied, roll off on printed skills.
 [Phases](phases-of-the-game.md#2-the-turn-roll) [RB]

@@ -11,6 +11,16 @@ or less" reads the raw finish roll, without bonuses from the Crowd Meter or
 cards. This matches get-diced's match engine. srgpc's Sharpshooter Formula applies the finish
 card's skill boosts first. [PC] **Awaiting confirmation from SRG.**
 
+## Turn roll bonuses after a bump
+
+Ruled for now (Brandon, 2026-12-21): The Hard Counter's turn roll bonus (+1,
+or +2 if your target won the last 2 turn rolls) applies once per turn roll
+phase. If the boosted roll bumps, the roll after the bump gets no bonus.
+[Phases](phases-of-the-game.md#2-the-turn-roll) **Awaiting clarification.**
+
+Also open: whether "your next turn roll is +1" (or -1) from a card works the
+same way, applying to the first roll only and not to the rolls after a bump.
+
 ## Count out
 
 - **Rulebook:** at the start of your turn, with no cards in hand and deck. [RB]

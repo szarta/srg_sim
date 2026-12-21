@@ -27,6 +27,37 @@
    - **A bump is part of the same turn roll.** The turn roll isn't over until
      someone wins it; the rolls after a bump continue it. (Brandon, 2026-12-21) [GD]
    - A bump is not a turn, which matters for "first turn" effects. [PC]
+   - **"The last turn roll"** means the last whole turn roll phase, not an
+     earlier roll in this one: who won it, and whether it had a bump. (Brandon, 2026-12-21) [GD]
+   - **"Once a turn roll"** (or "once per turn roll") counts across the whole turn roll, bumps included.
+     You may hold a once-a-turn-roll gimmick through a bump and use it on a
+     later roll of the same turn roll, but once you have used it, you can't
+     use it again until a new turn roll starts. (Brandon, 2026-12-21) [GD]
+
+   Example: Robert "The Brain" Dunn's gimmick reads "Once a turn roll, if your
+   opponent won the last turn roll, you may re-roll your turn roll." His
+   opponent won the last turn roll. This turn roll's first roll is a bump, and
+   he chooses not to use his gimmick. On the next roll he rolls lower, so he
+   re-rolls with his gimmick. If that re-roll is another bump, he rolls again
+   without it: he has used it this turn roll, and the turn roll isn't over
+   until someone wins it. (Brandon, 2026-12-21) [GD]
+
+   Example: McPeak Inc's gimmick reads "When you bump: If you did not bump on
+   the last turn roll, your opponent discards 1 card from their hand instead
+   of drawing." If the last turn roll phase had no bump and this one bumps
+   3 times, the gimmick triggers on all 3 bumps: "the last turn roll" is the
+   previous phase, and the earlier bumps in this phase don't count as it. (Brandon, 2026-12-21) [GD]
+
+   Example: Artful Dodge reads "If you re-rolled your last turn roll, this card
+   is also a Follow Up." It looks at the last turn roll phase: if you re-rolled
+   during that phase, it counts, bumps or not. (Brandon, 2026-12-21) [GD]
+
+   Example: The Hard Counter, in your discard pile, makes your turn roll +1
+   (or +2) when your target won the last turn roll(s). It applies once per
+   turn roll phase: if your +2 roll bumps, the roll after the bump is not +2.
+   (Brandon, 2026-12-21; awaiting confirmation) [GD] See
+   [Open questions](open-questions.md#turn-roll-bonuses-after-a-bump).
+
 5. **Effects on winning, losing or bumping** resolve. [PC-TERM]
 6. The winner draws 1 card. Drawing for a turn roll or a bump happens between
    turns, not during anyone's turn. [RB]
