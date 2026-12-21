@@ -73,7 +73,8 @@ might still reveal a spectacle. [RB]
 - **Pass and bury.** End your turn without playing a card. When the turn ends
   you must bury 1 card from your discard pile (choose it and put it on the
   bottom of your deck). This happens after the turn ends and before the next
-  turn roll. With an empty discard pile you bury nothing. (Brandon,
+  turn roll. You may pass with an empty discard pile; you bury nothing. If
+  there is a card to bury, you must bury it. [SRG-D] (Brandon,
   2026-12-21) If an effect lets you do something when you end your turn without
   playing a card, do it before or after the bury, as you choose. [RB]
 - **Use your gimmick, card effects or a spectacle.** A few gimmicks can be used

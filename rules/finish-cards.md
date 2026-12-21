@@ -38,6 +38,11 @@ nothing. When a finish hits (even as a stop), there is a finish roll. A finish
    finish itself, and the Crowd Meter. The total is what your opponent must
    tie or beat. [RB]
 
+A card that changes the Crowd Meter "for all effects", such as Takeover With
+The Ring Steps (V2) ("The Crowd Meter is considered -1 for all effects"),
+changes what card text reads, as in "if the Crowd Meter is 1 or less". It does
+not change the Crowd Meter's bonus to the finish roll. (Brandon, 2026-12-21) [GD]
+
 srgpc's "Sharpshooter Formula" orders the same steps, but applies the finish
 card's skill boosts before the check. Until SRG confirms otherwise, get-diced
 follows the raw roll. [PC]
@@ -51,6 +56,14 @@ follows the raw roll. [PC]
 3. If all three fail, **you win**. [RB]
 4. On a breakout, all cards both players have in play against each other are
    discarded, then the Crowd Meter goes up 1 level. [RB] [PC]
+
+## The Crowd Meter's top level
+
+In a singles match the Crowd Meter **stops at 5**, whether it goes up from a
+breakout or from a card. At 5, Shove Off The Ropes ("The Crowd Meter is +1.
+Draw cards equal to the Crowd Meter.") leaves it at 5 and draws 5 cards, and a
+finish roll gets +5. Other stipulations can go higher: check the Crowd Meter
+in use. [SRG-D]
 
 Some cards reduce the number of breakout rolls (The Rising Sun's Circle Of The
 Sun). In a Last Competitor Standing match that gives 8 rolls instead of 10.

@@ -12,6 +12,17 @@ Yes. The Lead and Follow Up requirements only apply on your own turn.
 No. A card played as a stop can't be stopped.
 [Stops](understanding-stops.md#rules-for-stops) [RB]
 
+**Takeover With The Ring Steps (V2) says "The Crowd Meter is considered -1 for
+all effects". Does it lower finish rolls?**
+No. It changes the Crowd Meter for card text that checks it, not the Crowd
+Meter's bonus to the finish roll.
+[Finish Cards](finish-cards.md#the-finish-roll) [GD]
+
+**Can the Crowd Meter go past 5?**
+Not in a singles match: it stops at 5, so at 5 Shove Off The Ropes draws
+5 cards. Other stipulations can go higher.
+[Finish Cards](finish-cards.md#the-crowd-meters-top-level) [SRG-D]
+
 **If I stop a card with a Finish, do I get a finish roll?**
 Yes. A Finish that hits causes a finish roll, including one played as a stop.
 [Stops](understanding-stops.md#rules-for-stops) [RB] [SIM]
@@ -24,6 +35,42 @@ play for gimmicks that count stops.
 **Does stopping a card with my Grapple count as "hitting a Grapple"?**
 Yes for gimmicks, unless the gimmick says "during your turn".
 [Stops](understanding-stops.md#rules-for-stops) [LTS3]
+
+**My entrance triggers "when you hit one of those cards". Does playing one of
+them as a stop count?**
+Yes. A card you play hits whenever you get to do its effects, as a stop too;
+only a card put into play without being played doesn't hit. Defensive Training
+With Gia de Los Muertos, for example, gives its +1 to your next turn roll when
+you stop with one of its cards. If an effect says "during your turn", a stop on
+your opponent's turn doesn't count.
+[Card Interactions](card-interactions.md#hit-put-into-play-and-played) [RB] [PC] [LTS3]
+
+**My discard pile is empty. Can I still pass?**
+Yes. You bury nothing. If there is a card in your discard pile, passing means
+you must bury one. [Phases](phases-of-the-game.md#3-your-turn) [SRG-D] [GD]
+
+**A card tells me to do something I can't, such as bury from an empty discard
+pile. Can I still play it?**
+Yes. Do as much of its text as you can. The exception is an optional cost,
+such as "you may bury 4 cards in your hand to…": you need all 4 to use it.
+[Card Interactions](card-interactions.md#doing-as-much-as-you-can) [SRG-D]
+
+**Terra hits a Grapple ("bury 2 cards in any player's discard pile"). Only one
+discard pile has a card, and it has just 1. Must I bury it?**
+No. Choose the player first, then check their discard pile. You may choose the
+player with the empty pile, and then nothing is buried.
+[Card Interactions](card-interactions.md#doing-as-much-as-you-can) [SRG-D]
+
+**My Lead says "+1 to Submission during breakout rolls". Does that still count
+turns later?**
+Yes. A card that hits stays in play until someone breaks out or an effect
+discards it, and its lasting text applies the whole time.
+[Card Interactions](card-interactions.md#hit-put-into-play-and-played) [GD]
+
+**My Finish stays in play after a breakout. Do its skill boosts still count?**
+Yes, for everything, turn rolls included, while it stays in play. Only text
+that says it boosts one roll, such as "+1 to your Finish roll", is limited to
+that roll. [Card Interactions](card-interactions.md#skill-boosts) [SRG-D]
 
 **How many cards can I play in a turn?**
 Normally 1, hit or stopped. If effects let you play more, still only 2 can hit;
@@ -62,6 +109,12 @@ card's discard-pile effect does apply once it is there.
 **A card says to search my deck, without "may". Must I take a card?**
 No. You may fail to find.
 [Card Interactions](card-interactions.md#moving-cards) [PC]
+
+**My gimmick looks for a card with "Cat" in the name. Does "Catch Chicken
+Wing" count?**
+Yes. Any part of the name counts, even inside another word: "Catch",
+"Kitty-Cat-A-Pult" and "Cat's Claws" all have "Cat" in the name.
+[Card Interactions](card-interactions.md#name-keywords) [GD]
 
 **Does a gimmick that counts "cards" count my entrance?**
 No. "Cards" means deck cards (#1–30), not competitors, entrances or
@@ -129,6 +182,16 @@ Yes. Its text is blank until you meet the requirement.
 **Does my entrance count toward my two skill cards?**
 No. [Skill Cards](understanding-skill-cards.md#the-limit-of-two) [GD]
 
+**Does an =8 card scale for tornado tag teams and trios?**
+Yes, for now: exactly 16 for a tornado, exactly 24 for a trio. It isn't
+written down by SRG, so it may change.
+[Skill Cards](understanding-skill-cards.md#tornado-tag-teams-and-trios) [GD]
+
+**Do Iku-Zo cards count toward my two skill cards?**
+The deck cards do (Colossal Smash, for example). The entrance gear doesn't
+(Giant Mode, for example): it's an entrance, not a deck card.
+[Skill Cards](understanding-skill-cards.md#the-limit-of-two) [GD]
+
 **Can I use another competitor's finishes?**
 Only finishes with a logo your competitor prints, and generic finishes with no
 logo. [Finish Cards](finish-cards.md#which-finishes-you-may-use) [RB]
@@ -150,6 +213,12 @@ No. It's revealed with your competitor, not played or in play.
 **Can a card stop me from taking a mulligan?**
 No. A mulligan triggers nothing and card text can't forbid it.
 [Phases](phases-of-the-game.md#3-your-turn) [PC]
+
+**Giant Mode lists Power-Power-Technique-Technique-Technique. Must I roll them
+in that order? Do I choose when to use it?**
+Any order counts, and you don't choose: it triggers as soon as you have rolled
+them all, then starts counting again.
+[Building A Deck](building-a-deck.md#entrance-gear) [GD]
 
 **Can I use a spectacle and a turning point?**
 No. A turning point is chosen instead of a spectacle team, before the match.

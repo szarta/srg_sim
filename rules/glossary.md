@@ -11,7 +11,7 @@ Terminology page and the "Let's Talk Shop!" series.
 | **Bump in / bump out** | Multiplayer bump rules. See [Multiplayer](multiplayer.md). |
 | **Class** | A competitor's 10 and 9 pair: Goliath, Warrior, Gunslinger, Assassin, Summoner, Cyber. [GD] |
 | **Count out** | Win with no cards in hand or deck at the start of your turn. [RB] |
-| **Crowd Meter** | Shared levels 0–5; up one level on each breakout; adds to finishes and may add rules. [RB] |
+| **Crowd Meter** | Shared levels 0–5 (in singles it stops at 5); up one level on each breakout; adds to finishes and may add rules. [RB] [SRG-D] |
 | **Diversity** | In a tournament, when two players use the same competitor, only the higher-placed one advances. [PC-TERM] |
 | **Double team** | Two players with the same skill combine turn rolls. [RB] |
 | **GM** | General manager: runs the rules and structure of play, sets stipulations and tournaments. Appointed locally; assigned at official events. [RB] |

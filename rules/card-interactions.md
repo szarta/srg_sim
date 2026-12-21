@@ -7,6 +7,10 @@
   played; once it hits, you have 9. [RB] [PC]
 - **Hit.** A card hits when it is played and not stopped: it goes into play and
   all its text happens. A stop that stops a card is also hit. [RB] [PC] [SIM]
+- **Staying in play.** A card that hits stays in play until a breakout
+  discards all cards in play, or another effect discards it or moves it. Its
+  lasting text, such as skill boosts or "+1 to Submission during breakout
+  rolls", applies the whole time it is there. [RB] (Brandon, 2026-12-21) [GD]
 - **Put into play.** An effect can put a card into play without playing it.
   That is not a hit: [PC] [LTS3]
   - it can't be stopped;
@@ -17,6 +21,31 @@
   - its lasting text does (skill boosts, and text that applies while it is in
     play);
   - a Finish put into play does **not** cause a finish roll.
+
+## Skill boosts
+
+A card's skill boosts ("+2 to Agility") last while it is in play. They count
+for everything that reads your skills: turn rolls, finish and breakout rolls,
+and skill comparisons ("if your Strike is greater than…"). Text that boosts
+only one roll says so ("+1 to your Finish roll"). A Finish that stays in play
+after a breakout, such as But Still, Like Dust, I'll Rise, keeps its skill
+boosts for as long as it stays. [RB] [SRG-D]
+
+## Doing as much as you can
+
+You can play a card even when part of its text can't happen. Do as much of
+its text as you can and skip the rest: "bury 3 cards in your opponent's
+discard pile" with 1 card there buries that 1; with none, it buries nothing.
+[SRG-D] Text you can do is not optional unless it says "may". (Brandon, 2026-12-21) [GD]
+
+- **Optional costs must be paid in full.** An effect you choose to use, such
+  as a gimmick that says "you may bury 4 cards in your hand to add +2 to your
+  turn roll", needs the whole cost: with 3 cards in hand you can't use it.
+  [SRG-D]
+- **Choose first, then check.** When an effect lets you choose a player
+  ("bury 2 cards in any player's discard pile"), choose the player first, then
+  do what you can with that player's cards. You may choose a player whose
+  discard pile is empty, and then nothing is buried. [SRG-D]
 
 ## Order of effects
 
@@ -112,8 +141,9 @@ care about that roll see it. [PC]
 ## Name keywords
 
 "A card with *X* in the name" matches any card whose name contains *X*, even
-inside another word: "Stable" contains "Table". See
-[Understanding Keywords](understanding-keywords.md). [SIM]
+inside another word: "Stable" contains "Table", and "Catch Chicken Wing",
+"Kitty-Cat-A-Pult" and "Catch The Leg" are all *Cat* cards. See
+[Understanding Keywords](understanding-keywords.md). (Brandon, 2026-12-21) [GD] [SIM]
 
 ## Opponent, target and tunnel
 

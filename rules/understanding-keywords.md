@@ -10,8 +10,8 @@ with *Rush* in the name". [CARD] srgpc.net keeps a list of name keywords and
 the competitors and cards that use each one. [PC]
 
 - **Any part of the name counts.** Matching is by the letters, not whole
-  words, and ignores capitals: "Bladder Punch" is a *Ladder* card, and
-  "Stable" contains *Table*. [SIM]
+  words, and ignores capitals: "Bladder Punch" is a *Ladder* card, "Stable"
+  contains *Table*, and "Catch Chicken Wing" is a *Cat* card. (Brandon, 2026-12-21) [GD] [SIM]
 - **Only the name counts**, unless the text says otherwise. [CARD]
 - **A keyword isn't a weapon line.** A weapon line (Ladder, Steel Chain,
   Thumbtack…) is a printed set of cards built around one weapon. A card that

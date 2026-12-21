@@ -52,6 +52,30 @@ One entrance, optional. It is revealed with your competitor at the start of the
 match, and it is not played and not in play. Some entrances carry a logo or a
 skill requirement. [RB] [PC] [GD]
 
+### Entrance gear
+
+Six entrances are **entrance gear**: Giant Mode, High-Level Parkour, Satellite
+Scan, Solar Shotgun, Summoning Circle and Volcanic Claymore. Each lists skills
+("When you rolled these skills for your turn roll: Power-Power-Technique-
+Technique-Technique") and an effect. [CARD]
+
+- **Keep track** of the skills you roll for your turn rolls. Once you have
+  rolled every skill on the list, the effect happens. (Brandon, 2026-12-21) [GD]
+- **Any order.** The list is a set, not a sequence: for Giant Mode, Power,
+  Technique, Power, Technique, Technique counts. Skills you roll that aren't on
+  the list don't break it. (Brandon, 2026-12-21) [GD]
+- **Automatic.** It isn't optional: it triggers when the last skill is
+  rolled, even when there is nothing for it to affect. (Brandon, 2026-12-21) [GD]
+- **Repeatable.** After it triggers, the tracking starts again from nothing.
+  (Brandon, 2026-12-21) [GD]
+- **Skill requirement.** Each needs its class's skills (for example, Giant
+  Mode needs Power 10 and Grapple 9); get-diced shows the requirement on each
+  card. Entrance gear can't be used by a tornado tag team or a trio: see
+  [Skill Cards](understanding-skill-cards.md#tornado-tag-teams-and-trios).
+  [CARD] [GD]
+- [Gear Break](understanding-keywords.md#rules-keywords) blanks entrance gear
+  and resets its tracking until the next turn roll. [CARD]
+
 ## Spectacles and turning points
 
 Spectacle cards sit beside the deck, not in it. Choose Newman or Valiant. A

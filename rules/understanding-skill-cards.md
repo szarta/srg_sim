@@ -18,8 +18,9 @@ bottom left corner. Skill cards are among the strongest cards in the game. [RB]
 
 - A deck may hold **at most 2** skill cards. [RB] [PC]
 - **Entrances don't count** toward the limit: they aren't skill cards, because
-  they have no number #1–30 and aren't part of the deck. (Brandon,
-  2026-12-21) [GD]
+  they have no number #1–30 and aren't part of the deck. So an Iku-Zo class
+  card in your deck, such as Colossal Smash, counts, but Iku-Zo entrance gear,
+  such as Giant Mode, doesn't. (Brandon, 2026-12-21) [GD]
 - Some entrances and competitors raise it, for example the L.F.F. Triple Threat
   Triad Title Belt (1 more) and Runtime Terror (V2) (up to 5). [CARD] [GD]
 
@@ -50,6 +51,9 @@ Requirements scale: [RB] [PC] [GD]
 | =8 | 8 | 16 | 24 |
 | Class | 10 / 9 | 20 / 18 | 30 / 27 |
 
+- **=8 scales too:** exactly 16 for a tornado tag team, exactly 24 for a
+  trio. This is the current answer used in tournament play, such as Faction
+  Wars, but SRG hasn't written it down, so it may change. (Brandon, 2026-12-21) [GD]
 - On an =8 card that compares two of your skills, the compared skill must also
   be higher at the larger scale. [GD]
 - **16+ Tag Teams** cards don't scale to trios. [RB]

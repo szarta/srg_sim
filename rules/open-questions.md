@@ -21,6 +21,12 @@ phase. If the boosted roll bumps, the roll after the bump gets no bonus.
 Also open: whether "your next turn roll is +1" (or -1) from a card works the
 same way, applying to the first roll only and not to the rolls after a bump.
 
+## Entrance gear and bumps
+
+Entrance gear counts the skills you roll "for your turn roll". Do the rolls
+before a bump count, and do rolls of a turn roll you lose count?
+[Building A Deck](building-a-deck.md#entrance-gear)
+
 ## Count out
 
 - **Rulebook:** at the start of your turn, with no cards in hand and deck. [RB]

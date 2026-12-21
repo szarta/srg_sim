@@ -13,6 +13,8 @@ reveal when they apply. They are not in your deck and are never "played". [RB]
 - **One per match.** You may use only 1 spectacle in a match. Once you have
   used one, you can't use another. In team play the choice is per team, and
   the limit covers the whole team. [RB] [GD]
+- **Tornado tag teams and trios** use spectacles too, the same as any other
+  team. (Brandon, 2026-12-21) [GD]
 - **Timing.** Each spectacle says when it can be revealed. Because you might
   still reveal one, a turn isn't over until the player says so. [RB]
 - Spectacles may break the usual rules of the game. Spectacles are optional.
