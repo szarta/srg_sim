@@ -113,7 +113,7 @@ No. You may fail to find.
 **My gimmick looks for a card with "Cat" in the name. Does "Catch Chicken
 Wing" count?**
 Yes. Any part of the name counts, even inside another word: "Catch",
-"Kitty-Cat-A-Pult" and "Cat's Claws" all have "Cat" in the name.
+"Kitty-Cat-A-Pult!" and "Cat's Claws" all have "Cat" in the name.
 [Card Interactions](card-interactions.md#name-keywords) [GD]
 
 **Does a gimmick that counts "cards" count my entrance?**

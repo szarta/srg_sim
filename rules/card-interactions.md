@@ -142,7 +142,7 @@ care about that roll see it. [PC]
 
 "A card with *X* in the name" matches any card whose name contains *X*, even
 inside another word: "Stable" contains "Table", and "Catch Chicken Wing",
-"Kitty-Cat-A-Pult" and "Catch The Leg" are all *Cat* cards. See
+"Kitty-Cat-A-Pult!" and "Catch The Leg" are all *Cat* cards. See
 [Understanding Keywords](understanding-keywords.md). (Brandon, 2026-12-21) [GD] [SIM]
 
 ## Opponent, target and tunnel
